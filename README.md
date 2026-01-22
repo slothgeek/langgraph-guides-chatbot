@@ -2,9 +2,13 @@
 
 Este tutorial te guiará a través de la construcción de un chatbot inteligente usando LangGraph, un framework especializado para construir agentes de IA con control total sobre la lógica y el flujo de ejecución.
 
-## 1. ¿Qué es LangGraph?
+## 1. ¿Qué es LangGraph, explicado fácil?
 
-**LangGraph** es un framework de código abierto desarrollado por LangChain que te permite construir agentes de IA a bajo nivel. A diferencia de otros frameworks que abstraen demasiado, LangGraph te da la libertad de programar tu agente con tus propias reglas y lógica personalizada.
+**LangGraph** es un framework para crear flujos de trabajo con inteligencia artificial, donde una IA puede tomar decisiones, repetir pasos, cambiar de camino o pedir ayuda a otras IAs.
+
+Si LangChain te permite conectar herramientas, LangGraph te permite organizar el razonamiento.
+
+👉 Pensalo como un mapa de decisiones para una IA.
 
 ### Características principales:
 
